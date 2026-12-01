@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proti prúdu – Punk Festival · 6.–7. 8. 2027 · Rajecké Teplice</title>
+<meta name="description" content="Proti prúdu – nový punkový open-air festival s kempom. 6.–7. augusta 2027, Camping Slnečné skaly, Rajecké Teplice. Slovenská a česká punková scéna, pódium pre začínajúce kapely, výťažok pre útulok.">
+<meta name="theme-color" content="#1f2020">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Proti prúdu – Punk Festival 2027">
+<meta property="og:description" content="Otvárame prvý ročník! 6.–7. 8. 2027 · Camping Slnečné skaly · Rajecké Teplice">
+<meta property="og:image" content="assets/img/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="assets/img/logomark.svg">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="star" viewBox="0 0 200 200">
+      <path d="M100 4 L114 70 L170 22 L130 84 L196 92 L132 112 L178 170 L114 130 L104 196 L88 132 L30 178 L72 114 L6 106 L70 88 L24 30 L86 70 Z" fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="paw" viewBox="0 0 64 64">
+      <ellipse cx="32" cy="42" rx="14" ry="12"/><ellipse cx="14" cy="26" rx="6" ry="8"/><ellipse cx="26" cy="15" rx="6" ry="8"/><ellipse cx="40" cy="15" rx="6" ry="8"/><ellipse cx="51" cy="26" rx="6" ry="8"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="demo-bar" data-i18n="demoBar">DEMO verzia stránky – nákup lístkov je len ukážka, nič sa neplatí.</div>
+
+<header class="nav" id="top">
+  <a class="nav__brand" href="#top" aria-label="Proti prúdu – domov"><img src="assets/img/logomark.svg" alt="" width="40" height="44"></a>
+  <nav class="nav__links" id="navLinks">
+    <a href="#festival" data-i18n="navAbout">Festival</a>
+    <a href="#program" data-i18n="navProgram">Program</a>
+    <a href="#listky" data-i18n="navTickets">Lístky</a>
+    <a href="#dobrovolnici" data-i18n="navVolunteers">Dobrovoľníci</a>
+    <a href="#utulok" data-i18n="navShelter">Útulok</a>
+    <a href="#miesto" data-i18n="navPlace">Miesto</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="nav__right">
+    <div class="lang" role="group" aria-label="Jazyk / Language">
+      <button type="button" data-lang="sk" aria-pressed="true">SK</button><button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn--pink btn--sm nav__cta" href="#listky" data-i18n="ctaTickets">Lístky</a>
+    <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__photo" role="img" aria-label="Spevák s gitarou na koncerte"></div>
+  <svg class="star star--yellow hero__star" aria-hidden="true"><use href="#star"/></svg>
+  <div class="hero__inner">
+    <img class="hero__logo" src="assets/img/logo-primary-pink.svg" alt="Proti prúdu – Punk Festival" width="520" height="352">
+    <h1 class="shout" data-i18n="heroTitle">Otvárame prvý ročník!</h1>
+    <p class="mono hero__lead" data-i18n="heroLead">Dva dni pod hviezdami, férový prístup a poctivý nekomerčný punk.</p>
+    <div class="hero__meta">
+      <div class="datebox"><strong>2027</strong><span data-i18n="heroDate">6–7 august</span></div>
+      <div class="hero__place">
+        <b>Camping Slnečné skaly</b>
+        <span>Rajecké Teplice</span>
+      </div>
+    </div>
+    <div class="countdown" aria-live="off">
+      <div><b id="cdD">--</b><span data-i18n="cdDays">dní</span></div>
+      <div><b id="cdH">--</b><span data-i18n="cdHours">hod</span></div>
+      <div><b id="cdM">--</b><span data-i18n="cdMin">min</span></div>
+      <div><b id="cdS">--</b><span data-i18n="cdSec">sek</span></div>
+    </div>
+    <div class="hero__cta">
+      <a class="btn btn--pink" href="#listky" data-i18n="ctaBuy">Kúpiť lístok</a>
+      <a class="btn btn--ghost" href="#kapely" data-i18n="ctaBand">Máš kapelu?</a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee__track">
+  <span>PROTI PRÚDU</span><i>★</i><span>PUNK FESTIVAL</span><i>★</i><span>6–7.8.2027</span><i>★</i><span>CHANGE THE RULES</span><i>★</i><span>NO RISK, NO STORY</span><i>★</i><span>DIY</span><i>★</i>
+  <span>PROTI PRÚDU</span><i>★</i><span>PUNK FESTIVAL</span><i>★</i><span>6–7.8.2027</span><i>★</i><span>CHANGE THE RULES</span><i>★</i><span>NO RISK, NO STORY</span><i>★</i><span>DIY</span><i>★</i>
+</div></div>
+
+<!-- ABOUT -->
+<section class="section" id="festival">
+  <div class="wrap">
+    <p class="kicker mono" data-i18n="aboutKicker">// o festivale</p>
+    <h2 class="shout" data-i18n="aboutTitle">Plávame proti prúdu</h2>
+    <div class="about">
+      <div class="about__text">
+        <p class="big" data-i18n="aboutP1">Proti prúdu je dvojdňový punkový open-air festival s kempom v prírode pri rieke, kúsok od Žiliny.</p>
+        <p data-i18n="aboutP2">Nechceme súperiť s veľkými festivalmi menami hviezd. Chceme menší, férový a komunitný festival, kde nie si zákazník, ale súčasť partie. Hrá tu výhradne slovenská a česká scéna – známe mená aj kapely, ktoré ešte nikto neobjavil.</p>
+        <ul class="facts mono">
+          <li><b data-i18n="fact1a">2 dni</b> <span data-i18n="fact1b">piatok – sobota, kemp od piatka 12:00 do nedele 12:00</span></li>
+          <li><b data-i18n="fact2a">2 pódiá</b> <span data-i18n="fact2b">hlavné pódium + GARÁŽ pre začínajúce kapely</span></li>
+          <li><b data-i18n="fact3a">~2 000 ľudí</b> <span data-i18n="fact3b">zámerne menší festival, žiadne tlačenice</span></li>
+          <li><b data-i18n="fact4a">100 % SK/CZ</b> <span data-i18n="fact4b">punk rock, hardcore, ska-punk, street punk</span></li>
+        </ul>
+      </div>
+      <div class="values">
+        <article class="value"><h3>DIY</h3><p data-i18n="val1">Festival stavajú ľudia z komunity, nie agentúra.</p></article>
+        <article class="value"><h3 data-i18n="val2t">Priestor pre nových</h3><p data-i18n="val2">Začínajúce kapely hrajú na rovnakom festivale ako známe mená.</p></article>
+        <article class="value"><h3 data-i18n="val3t">Férová cena</h3><p data-i18n="val3">Dostupný lístok – alebo vstup za dobrovoľnícku prácu.</p></article>
+        <article class="value"><h3 data-i18n="val4t">Príroda</h3><p data-i18n="val4">Vratné poháre, triedenie odpadu a po sebe upraceme.</p></article>
+        <article class="value value--pink"><h3 data-i18n="val5t">Pre útulok</h3><p data-i18n="val5">Zisk festivalu ide útulku pre zvieratá.</p></article>
+        <article class="value value--yellow"><h3 data-i18n="val6t">Rešpekt</h3><p data-i18n="val6">Nulová tolerancia k rasizmu, sexizmu a homofóbii. Na mieste je awareness tím.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAM -->
+<section class="section section--torn section--ink" id="program">
+  <div class="wrap">
+    <p class="kicker mono" data-i18n="progKicker">// program</p>
+    <h2 class="shout" data-i18n="progTitle">Dve pódiá, jedna partia</h2>
+    <div class="stages">
+      <article class="stage">
+        <span class="stage__tag mono" data-i18n="stage1tag">5–6 kapiel denne</span>
+        <h3 data-i18n="stage1t">Hlavné pódium</h3>
+        <p data-i18n="stage1">Slovenské a české punkové kapely. V prvom ročníku menšie a stredne známe mená – presne tie, ktoré chceš vidieť zblízka.</p>
+      </article>
+      <article class="stage stage--garage">
+        <span class="stage__tag mono" data-i18n="stage2tag">open call · ~5 kapiel denne</span>
+        <h3>GARÁŽ</h3>
+        <p data-i18n="stage2">Pódium pre začínajúce a regionálne kapely vybrané cez otvorenú výzvu. Neskoro večer punk/ska DJ set.</p>
+      </article>
+      <article class="stage stage--diy">
+        <span class="stage__tag mono" data-i18n="stage3tag">celý deň</span>
+        <h3 data-i18n="stage3t">DIY zóna</h3>
+        <p data-i18n="stage3">Sieťotlač tričiek a nášiviek priamo na mieste, burza vinylov a fanzinov a stánok útulku.</p>
+      </article>
+    </div>
+
+    <div class="lineup">
+      <div class="lineup__head">
+        <h3 class="shout shout--sm" data-i18n="lineupTitle">Line-up čoskoro</h3>
+        <p class="mono" data-i18n="lineupSub">Bude to stáť za to. Ohlasujeme len kapely, ktoré máme naozaj zazmluvnené.</p>
+      </div>
+      <ul class="lineup__grid" aria-label="Line-up – čoskoro">
+        <li>???</li><li>???</li><li>???</li><li>???</li><li>???</li><li>???</li><li>???</li><li>???</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- OPEN CALL -->
+<section class="opencall" id="kapely">
+  <div class="opencall__photo" role="img" aria-label="Spevák pri mikrofóne"></div>
+  <div class="wrap opencall__inner">
+    <svg class="star star--pink opencall__star" aria-hidden="true"><use href="#star"/></svg>
+    <h2 class="shout" data-i18n="ocTitle">Máš kapelu a chceš hrať?</h2>
+    <p class="mono big" data-i18n="ocLead">Dávame šancu neobjaveným talentom.</p>
+    <p data-i18n="ocText">Prvý ročník patrí tým, ktorí si zaslúžia byť počutí. Na pódiu GARÁŽ hráš bez honorára, ale dostaneš:</p>
+    <ul class="ticks">
+      <li data-i18n="oc1">priestor na festivale pred stovkami ľudí</li>
+      <li data-i18n="oc2">jedlo a pitie</li>
+      <li data-i18n="oc3">vstup a miesto v kempe</li>
+      <li data-i18n="oc4">propagáciu na sieťach festivalu</li>
+    </ul>
+    <p class="mono" data-i18n="ocSend">Pošli nám svoju tvorbu (odkaz na hudbu, pár slov o kapele, odkiaľ ste):</p>
+    <a class="btn btn--yellow" href="mailto:protiprudu.info@gmail.com?subject=Open%20call%20%E2%80%93%20GAR%C3%81%C5%BD%202027">protiprudu.info@gmail.com</a>
+  </div>
+</section>
+
+<!-- TICKETS -->
+<section class="section section--pink" id="listky">
+  <div class="wrap">
+    <p class="kicker mono" data-i18n="tixKicker">// lístky</p>
+    <h2 class="shout shout--dark" data-i18n="tixTitle">Lístky už teraz v predaji</h2>
+    <p class="tix__note mono" data-i18n="tixNote">Čím skôr, tým lacnejšie. Kemp je v cene permanentky. Ceny sú vrátane DPH.</p>
+    <div class="tix">
+      <article class="ticket-card ticket-card--main">
+        <span class="badge" id="phaseBadge">Early bird</span>
+        <h3 data-i18n="t2day">Permanentka 2 dni</h3>
+        <p class="ticket-card__sub" data-i18n="t2daySub">piatok + sobota, kemp v cene</p>
+        <p class="price"><span id="price2">29</span> €</p>
+        <ul class="tiers mono">
+          <li data-tier="early"><span data-i18n="tierEarly">Early bird (do 31. 3.)</span><b>29 €</b></li>
+          <li data-tier="pre"><span data-i18n="tierPre">Predpredaj</span><b>35 €</b></li>
+          <li data-tier="gate"><span data-i18n="tierGate">Na mieste</span><b>42 €</b></li>
+        </ul>
+        <button class="btn btn--dark btn--block" type="button" data-buy="pass2" data-i18n="buy">Kúpiť</button>
+      </article>
+      <article class="ticket-card">
+        <h3 data-i18n="t1day">Jednodňová</h3>
+        <p class="ticket-card__sub" data-i18n="t1daySub">piatok alebo sobota</p>
+        <p class="price"><span id="price1">22</span> €</p>
+        <ul class="tiers mono">
+          <li data-tier="pre"><span data-i18n="tierPre">Predpredaj</span><b>22 €</b></li>
+          <li data-tier="gate"><span data-i18n="tierGate">Na mieste</span><b>26 €</b></li>
+        </ul>
+        <button class="btn btn--dark btn--block" type="button" data-buy="day1" data-i18n="buy">Kúpiť</button>
+      </article>
+      <article class="ticket-card ticket-card--vol">
+        <h3 data-i18n="tVol">Dobrovoľník</h3>
+        <p class="ticket-card__sub" data-i18n="tVolSub">za odpracované zmeny</p>
+        <p class="price" data-i18n="free">0 €</p>
+        <p class="mono" data-i18n="tVolText">Lístok si môžeš kúpiť. Alebo si ho odmakať.</p>
+        <a class="btn btn--pink btn--block" href="#dobrovolnici" data-i18n="tVolBtn">Chcem pomôcť</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- VOLUNTEERS -->
+<section class="section" id="dobrovolnici">
+  <div class="wrap vol">
+    <div>
+      <p class="kicker mono" data-i18n="volKicker">// dobrovoľníci</p>
+      <h2 class="shout" data-i18n="volTitle">Odmakaj si lístok</h2>
+      <p class="big" data-i18n="volLead">Festival robia ľudia. Hľadáme 60 – 80 dobrovoľníkov, ktorí za odpracované zmeny dostanú vstup na festival.</p>
+      <ul class="ticks">
+        <li data-i18n="vol1">upratovanie areálu a kempu</li>
+        <li data-i18n="vol2">páskovanie a kontrola lístkov</li>
+        <li data-i18n="vol3">parkovisko</li>
+        <li data-i18n="vol4">stavba a demontáž</li>
+        <li data-i18n="vol5">info stánok a triedenie odpadu</li>
+      </ul>
+      <p class="mono small" data-i18n="volRules">Dostaneš jasný rozpis zmien a stravu počas zmeny. Presné pravidlá (koľko hodín za lístok) pošleme prihláseným.</p>
+    </div>
+    <form class="form card" id="volForm" novalidate>
+      <h3 data-i18n="volFormT">Prihláška</h3>
+      <label><span data-i18n="fName">Meno a priezvisko</span><input name="name" required autocomplete="name"></label>
+      <label><span>E-mail</span><input name="email" type="email" required autocomplete="email"></label>
+      <fieldset>
+        <legend data-i18n="volPick">Čo by si chcel/a robiť?</legend>
+        <label class="check"><input type="checkbox" name="area" value="clean"><span data-i18n="vol1s">Upratovanie</span></label>
+        <label class="check"><input type="checkbox" name="area" value="gate"><span data-i18n="vol2s">Vstup a páskovanie</span></label>
+        <label class="check"><input type="checkbox" name="area" value="parking"><span data-i18n="vol3s">Parkovisko</span></label>
+        <label class="check"><input type="checkbox" name="area" value="build"><span data-i18n="vol4s">Stavba / demontáž</span></label>
+        <label class="check"><input type="checkbox" name="area" value="info"><span data-i18n="vol5s">Info stánok</span></label>
+      </fieldset>
+      <label class="check"><input type="checkbox" name="adult" required><span data-i18n="volAdult">Mám aspoň 18 rokov</span></label>
+      <p class="form__err" id="volErr" role="alert" hidden></p>
+      <button class="btn btn--pink btn--block" type="submit" data-i18n="volSend">Odoslať prihlášku</button>
+      <p class="demo-note" data-i18n="demoForm">DEMO – prihláška sa nikam neodošle.</p>
+      <div class="form__ok" id="volOk" hidden>
+        <svg class="star star--yellow" aria-hidden="true"><use href="#star"/></svg>
+        <p class="shout shout--sm" data-i18n="volOkT">Si v tom s nami!</p>
+        <p data-i18n="volOk">V ostrej verzii by ti teraz prišiel e-mail s rozpisom zmien. Toto je len ukážka – nič sa neodoslalo.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- SHELTER -->
+<section class="section section--purple" id="utulok">
+  <div class="wrap shelter">
+    <svg class="shelter__paw" aria-hidden="true"><use href="#paw"/></svg>
+    <div>
+      <p class="kicker mono" data-i18n="shKicker">// punkáč s dobrým srdcom</p>
+      <h2 class="shout" data-i18n="shTitle">Výťažok ide útulku</h2>
+      <p class="big" data-i18n="shLead">Zisk festivalu (príjmy mínus náklady) pôjde útulku pre opustené zvieratá. Charita nie je doplnok – je to súčasť toho, kto sme.</p>
+      <ul class="ticks">
+        <li data-i18n="sh1">stánok útulku priamo na festivale – adopcie a informácie</li>
+        <li data-i18n="sh2">zbierka krmiva – prines balíček, pomôžeš</li>
+        <li data-i18n="sh3">po festivale zverejníme, kam išlo každé euro</li>
+      </ul>
+      <p class="mono small" data-i18n="shSoon">Konkrétny útulok ohlásime čoskoro.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLACE -->
+<section class="section" id="miesto">
+  <div class="wrap">
+    <p class="kicker mono" data-i18n="plKicker">// miesto a doprava</p>
+    <h2 class="shout" data-i18n="plTitle">Pri rieke, pod skalami</h2>
+    <div class="place">
+      <div class="place__map card">
+        <iframe title="Mapa – Camping Slnečné skaly" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=18.6990%2C49.1330%2C18.7390%2C49.1510&amp;layer=mapnik&amp;marker=49.14203%2C18.71904"></iframe>
+        <a class="mono small" href="https://www.openstreetmap.org/?mlat=49.14203&amp;mlon=18.71904#map=15/49.14203/18.71904" target="_blank" rel="noopener" data-i18n="plMap">Otvoriť väčšiu mapu ↗</a>
+      </div>
+      <div class="place__info">
+        <h3>Camping Slnečné skaly</h3>
+        <p class="mono">Poluvsie, 013 13 Rajecké Teplice</p>
+        <dl class="info">
+          <dt data-i18n="plCarT">Autom</dt><dd data-i18n="plCar">cca 10 km zo Žiliny smerom na Rajec (cesta č. 64). Parkovisko pri vstupe.</dd>
+          <dt data-i18n="plBusT">Verejnou dopravou</dt><dd data-i18n="plBus">autobusom zo Žiliny smer Rajecké Teplice / Rajec, zastávka Poluvsie je pár minút pešo od kempu.</dd>
+          <dt data-i18n="plCampT">Kemp</dt><dd data-i18n="plCamp">otvorený od piatka 12:00 do nedele 12:00, sprchy a WC, dve stanové zóny v tichších častiach areálu.</dd>
+          <dt data-i18n="plSiteT">V areáli</dt><dd data-i18n="plSite">dve pódiá, foodtrucky aj s vegánskym jedlom, bar s platbou kartou, info stánok a prvá pomoc.</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section--ink" id="faq">
+  <div class="wrap wrap--narrow">
+    <p class="kicker mono">// FAQ</p>
+    <h2 class="shout" data-i18n="faqTitle">Časté otázky</h2>
+    <div class="faq">
+      <details><summary data-i18n="q1">Je kemp v cene lístka?</summary><p data-i18n="a1">Áno. Stanovanie je v cene 2-dňovej permanentky. Kemp je otvorený od piatka 12:00 do nedele 12:00.</p></details>
+      <details><summary data-i18n="q2">Kedy ohlásite kapely?</summary><p data-i18n="a2">Prvé kapely ohlásime na jar 2027. Ohlasujeme len kapely, ktoré máme zazmluvnené – žiadne prázdne sľuby.</p></details>
+      <details><summary data-i18n="q3">Dá sa platiť kartou?</summary><p data-i18n="a3">Áno, na bare sa platí bezhotovostne. Na nápoje používame vratné poháre.</p></details>
+      <details><summary data-i18n="q4">Ako funguje lístok za dobrovoľníctvo?</summary><p data-i18n="a4">Prihlásiš sa, vyberieš si oblasť a odpracuješ dohodnuté zmeny. Za to máš vstup na festival a stravu počas zmeny.</p></details>
+      <details><summary data-i18n="q5">Kam ide zisk z festivalu?</summary><p data-i18n="a5">Útulku pre zvieratá. Po festivale zverejníme, koľko peňazí išlo kam.</p></details>
+      <details><summary data-i18n="q6">Čo ak sa necítim bezpečne?</summary><p data-i18n="a6">Na festivale je viditeľný awareness tím. Máme nulovú toleranciu k rasizmu, sexizmu a homofóbii – nájdeš nás pri info stánku.</p></details>
+      <details><summary data-i18n="q7">Čo ak bude búrka?</summary><p data-i18n="a7">Máme krízový plán pre počasie, certifikované konštrukcie a evakuačné trasy. Počas festivalu budeme posielať aktuálne info na sieťach.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <img src="assets/img/logo-secondary-pink.svg" alt="Proti prúdu – Punk Festival" class="footer__logo" width="420" height="125">
+    <div class="footer__cols">
+      <div>
+        <p class="mono" data-i18n="ftContact">Kontakt</p>
+        <a href="mailto:protiprudu.info@gmail.com">protiprudu.info@gmail.com</a>
+      </div>
+      <div>
+        <p class="mono" data-i18n="ftWhen">Kedy a kde</p>
+        <p data-i18n="ftWhenTxt">6.–7. 8. 2027 · Camping Slnečné skaly, Rajecké Teplice</p>
+      </div>
+    </div>
+    <p class="footer__slogan shout shout--sm">Change the rules · No risk, no story</p>
+    <p class="footer__demo mono small" data-i18n="ftDemo">Toto je ukážková (demo) verzia stránky. Nákup lístkov a formuláre nie sú skutočné – nič sa neplatí ani neodosiela.</p>
+    <p class="mono small">© 2027 Proti prúdu</p>
+  </div>
+</footer>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal" id="checkout" hidden>
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="coTitle">
+    <button class="modal__x" type="button" data-close aria-label="Zavrieť">×</button>
+    <ol class="steps mono" aria-hidden="true"><li class="is-on">1</li><li>2</li><li>3</li><li>4</li></ol>
+
+    <!-- step 1 -->
+    <div class="step" data-step="1">
+      <h2 class="shout shout--sm" id="coTitle" data-i18n="co1T">Vyber si lístky</h2>
+      <div class="pick">
+        <div class="pick__row">
+          <div><b data-i18n="t2day">Permanentka 2 dni</b><small class="mono"><span data-i18n="t2daySub">piatok + sobota, kemp v cene</span> · <span class="js-p2">29</span> €</small></div>
+          <div class="qty" data-qty="pass2"><button type="button" data-d="-1" aria-label="−">−</button><output>0</output><button type="button" data-d="1" aria-label="+">+</button></div>
+        </div>
+        <div class="pick__row">
+          <div><b data-i18n="t1dayFri">Jednodňová – piatok</b><small class="mono"><span class="js-p1">22</span> €</small></div>
+          <div class="qty" data-qty="dayFri"><button type="button" data-d="-1" aria-label="−">−</button><output>0</output><button type="button" data-d="1" aria-label="+">+</button></div>
+        </div>
+        <div class="pick__row">
+          <div><b data-i18n="t1daySat">Jednodňová – sobota</b><small class="mono"><span class="js-p1">22</span> €</small></div>
+          <div class="qty" data-qty="daySat"><button type="button" data-d="-1" aria-label="−">−</button><output>0</output><button type="button" data-d="1" aria-label="+">+</button></div>
+        </div>
+      </div>
+      <p class="total"><span data-i18n="total">Spolu</span> <b><span class="js-total">0</span> €</b></p>
+      <p class="form__err" id="err1" role="alert" hidden></p>
+      <button class="btn btn--pink btn--block" type="button" data-next="2" data-i18n="next">Pokračovať</button>
+    </div>
+
+    <!-- step 2 -->
+    <form class="step form" data-step="2" id="buyerForm" novalidate hidden>
+      <h2 class="shout shout--sm" data-i18n="co2T">Tvoje údaje</h2>
+      <label><span data-i18n="fName">Meno a priezvisko</span><input name="name" required autocomplete="name"></label>
+      <label><span>E-mail</span><input name="email" type="email" required autocomplete="email"><small class="mono" data-i18n="emailHint">Sem by ti prišli lístky.</small></label>
+      <label class="check"><input type="checkbox" name="terms" required><span data-i18n="terms">Súhlasím s podmienkami festivalu</span></label>
+      <p class="total"><span data-i18n="total">Spolu</span> <b><span class="js-total">0</span> €</b></p>
+      <p class="form__err" id="err2" role="alert" hidden></p>
+      <div class="row2"><button class="btn btn--ghost" type="button" data-next="1" data-i18n="back">Späť</button><button class="btn btn--pink" type="submit" data-i18n="toPay">Na platbu</button></div>
+    </form>
+
+    <!-- step 3 -->
+    <div class="step" data-step="3" hidden>
+      <h2 class="shout shout--sm" data-i18n="co3T">Platba</h2>
+      <div class="demo-stamp" data-i18n="demoPay">DEMO – platba sa nestrhne. Údaje karty sú vymyslené a nikam sa neposielajú.</div>
+      <div class="paycard">
+        <label><span data-i18n="cardNo">Číslo karty</span><input value="4242 4242 4242 4242" readonly autocomplete="off" inputmode="none"></label>
+        <div class="row2">
+          <label><span data-i18n="cardExp">Platnosť</span><input value="12 / 30" readonly autocomplete="off"></label>
+          <label><span>CVC</span><input value="123" readonly autocomplete="off"></label>
+        </div>
+      </div>
+      <p class="total"><span data-i18n="total">Spolu</span> <b><span class="js-total">0</span> €</b></p>
+      <div class="row2"><button class="btn btn--ghost" type="button" data-next="2" data-i18n="back">Späť</button><button class="btn btn--pink" type="button" id="payBtn"><span class="pay-label"><span data-i18n="pay">Zaplatiť</span> <span class="js-total">0</span> €</span><span class="pay-loading" hidden><span class="spinner"></span> <span class="js-paying"></span></span></button></div>
+    </div>
+
+    <!-- step 4 -->
+    <div class="step" data-step="4" hidden>
+      <h2 class="shout shout--sm" data-i18n="co4T">Hotovo, vidíme sa pri rieke!</h2>
+      <div class="eticket" id="eticket">
+        <div class="eticket__top">
+          <img src="assets/img/logo-primary-pink.svg" alt="Proti prúdu" width="160" height="108">
+          <div class="mono">
+            <small data-i18n="order">Objednávka</small>
+            <b id="orderNo">PP27-000000</b>
+          </div>
+        </div>
+        <div class="eticket__body">
+          <div>
+            <p class="eticket__name" id="tkName"></p>
+            <ul class="mono" id="tkItems"></ul>
+            <p class="mono small">6.–7. 8. 2027 · Camping Slnečné skaly, Rajecké Teplice</p>
+          </div>
+          <div class="eticket__qr" id="tkQr"></div>
+        </div>
+        <p class="eticket__demo mono" data-i18n="tkDemo">UKÁŽKOVÝ LÍSTOK – NEPLATÍ NA VSTUP</p>
+      </div>
+      <p class="mono small" data-i18n="tkMail">V ostrej verzii by ti lístok prišiel aj e-mailom.</p>
+      <div class="row2"><button class="btn btn--ghost" type="button" id="printBtn" data-i18n="print">Vytlačiť</button><button class="btn btn--pink" type="button" data-close data-i18n="close">Zavrieť</button></div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/qrcode.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
