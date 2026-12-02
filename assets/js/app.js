@@ -24,7 +24,7 @@
     val3t: "Fair price", val3: "An affordable ticket – or free entry for volunteering.",
     val4t: "Nature", val4: "Reusable cups, waste sorting, and we clean up after ourselves.",
     val5t: "For the shelter", val5: "The festival’s profit goes to an animal shelter.",
-    val6t: "Respect", val6: "Zero tolerance for racism, sexism and homophobia. An awareness team is on site.",
+    val6t: "Respect", val6: "We\u2019re all in this together. Treat others fairly \u2013 and if anything\u2019s up, our team at the info stand will help.",
     progKicker: "// line-up", progTitle: "Two stages, one crew",
     stage1tag: "5–6 bands a day", stage1t: "Main stage",
     stage1: "Slovak and Czech punk bands. In year one, smaller and mid-sized names – exactly the ones you want to see up close.",
