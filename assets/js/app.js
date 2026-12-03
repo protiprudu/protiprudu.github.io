@@ -39,10 +39,11 @@
     ocText: "Year one belongs to those who deserve to be heard. On the GARÁŽ stage you play without a fee, but you get:",
     oc1: "a slot at a festival in front of hundreds of people", oc2: "food and drinks", oc3: "entry and a spot in the camp", oc4: "promotion on the festival’s social media",
     ocSend: "Send us your music (a link, a few words about the band, where you’re from):",
-    tixKicker: "// tickets", tixTitle: "Tickets on sale now",
-    tixNote: "The sooner, the cheaper. Camping is included in the 2-day pass. Prices include VAT.",
+    tixKicker: "// tickets", tixTitle: "Early bird on sale now",
+    tixNote: "Presale will come in several waves and the price will go up step by step – the sooner you buy, the better. Camping is included in the 2-day pass. Prices include VAT.",
     t2day: "2-day pass", t2daySub: "Friday + Saturday, camping included",
-    tierEarly: "Early bird (until 31 Mar)", tierPre: "Presale", tierGate: "At the gate",
+    tierNext: "Next presale waves", soon: "coming soon", soonCap: "Soon", soonSale: "On sale soon",
+    t1dayText: "We’ll announce day tickets and the price of the next waves later. Follow our Instagram.",
     buy: "Buy",
     t1day: "Day ticket", t1daySub: "Friday or Saturday",
     tVol: "Volunteer", tVolSub: "for working shifts", free: "€0",
@@ -73,9 +74,9 @@
     q5: "Where does the profit go?", a5: "To an animal shelter. After the festival we’ll publish how much money went where.",
     q6: "What if I don’t feel safe?", a6: "There’s a visible awareness team at the festival. Zero tolerance for racism, sexism and homophobia – find us at the info stand.",
     q7: "What if there’s a storm?", a7: "We have a weather emergency plan, certified structures and evacuation routes. During the festival we’ll post live updates on social media.",
-    ftContact: "Contact", ftWhen: "When & where", ftWhenTxt: "6–7 Aug 2027 · Camping Slnečné skaly, Rajecké Teplice",
+    ftContact: "Contact", ftFollow: "Follow us", ftWhen: "When & where", ftWhenTxt: "6–7 Aug 2027 · Camping Slnečné skaly, Rajecké Teplice",
     ftDemo: "This is a demo version of the site. Ticket purchase and forms are not real – nothing is charged or sent.",
-    co1T: "Pick your tickets", t1dayFri: "Day ticket – Friday", t1daySat: "Day ticket – Saturday",
+    co1T: "Pick your tickets",
     total: "Total", next: "Continue", back: "Back", toPay: "To payment",
     co2T: "Your details", emailHint: "This is where your tickets would go.", terms: "I agree to the festival terms",
     co3T: "Payment", demoPay: "DEMO – nothing will be charged. The card details are made up and are not sent anywhere.",
@@ -87,14 +88,12 @@
     sk: {
       errQty: "Vyber aspoň jeden lístok.", errName: "Napíš meno.", errEmail: "Skontroluj e-mail.", errTerms: "Potvrď súhlas s podmienkami.",
       errAdult: "Dobrovoľníci musia mať aspoň 18 rokov.", paying: "Spracúvam…",
-      pass2: "Permanentka 2 dni + kemp", dayFri: "Jednodňová – piatok", daySat: "Jednodňová – sobota",
-      phaseEarly: "Early bird do 31. 3.", phasePre: "Predpredaj", phaseGate: "Na mieste", close: "Zavrieť", started: "Festival práve beží!"
+      pass2: "Permanentka 2 dni + kemp (early bird)"
     },
     en: {
       errQty: "Pick at least one ticket.", errName: "Enter your name.", errEmail: "Check your e-mail.", errTerms: "Please accept the terms.",
       errAdult: "Volunteers must be at least 18.", paying: "Processing…",
-      pass2: "2-day pass + camping", dayFri: "Day ticket – Friday", daySat: "Day ticket – Saturday",
-      phaseEarly: "Early bird until 31 Mar", phasePre: "Presale", phaseGate: "At the gate", close: "Close", started: "The festival is on!"
+      pass2: "2-day pass + camping (early bird)"
     }
   };
 
@@ -165,46 +164,21 @@
   tick(); setInterval(tick, 1000);
 
   /* ---------- prices ---------- */
-  var EARLY_END = new Date("2027-04-01T00:00:00+02:00").getTime();
-  var PRICES = { early: { pass2: 29, day: 22 }, pre: { pass2: 35, day: 22 }, gate: { pass2: 42, day: 26 } };
-  function phase() {
-    var now = Date.now();
-    if (now < EARLY_END) return "early";
-    if (now < START) return "pre";
-    return "gate";
-  }
-  function price(type) { var p = PRICES[phase()]; return type === "pass2" ? p.pass2 : p.day; }
-
+  // Only early bird is on sale for now; later waves are not announced yet.
+  var PRICE_PASS2 = 29;
   function updatePrices() {
-    var ph = phase();
-    document.getElementById("price2").textContent = price("pass2");
-    document.getElementById("price1").textContent = price("day");
-    document.querySelectorAll(".js-p2").forEach(function (e) { e.textContent = price("pass2"); });
-    document.querySelectorAll(".js-p1").forEach(function (e) { e.textContent = price("day"); });
-    var badge = document.getElementById("phaseBadge");
-    badge.textContent = t(ph === "early" ? "phaseEarly" : ph === "pre" ? "phasePre" : "phaseGate");
-    var order = ["early", "pre", "gate"];
-    document.querySelectorAll(".tiers").forEach(function (ul) {
-      var items = ul.querySelectorAll("li");
-      var hasCurrent = Array.prototype.some.call(items, function (li) { return li.getAttribute("data-tier") === ph; });
-      var current = hasCurrent ? ph : "pre";
-      items.forEach(function (li) {
-        var tier = li.getAttribute("data-tier");
-        li.classList.toggle("is-now", tier === current);
-        li.classList.toggle("is-past", order.indexOf(tier) < order.indexOf(current));
-      });
-    });
+    document.querySelectorAll(".js-p2").forEach(function (e) { e.textContent = PRICE_PASS2; });
     renderTotal();
   }
 
   /* ---------- checkout ---------- */
   var modal = document.getElementById("checkout");
-  var qty = { pass2: 0, dayFri: 0, daySat: 0 };
+  var qty = { pass2: 0 };
   var buyer = { name: "", email: "" };
   var lastOrder = null;
   var lastFocus = null;
 
-  function total() { return qty.pass2 * price("pass2") + (qty.dayFri + qty.daySat) * price("day"); }
+  function total() { return qty.pass2 * PRICE_PASS2; }
   function renderTotal() {
     document.querySelectorAll(".js-total").forEach(function (e) { e.textContent = total(); });
     document.querySelectorAll("[data-qty]").forEach(function (q) { q.querySelector("output").textContent = qty[q.getAttribute("data-qty")]; });
@@ -223,9 +197,7 @@
 
   function openCheckout(preset) {
     lastFocus = document.activeElement;
-    qty = { pass2: 0, dayFri: 0, daySat: 0 };
-    if (preset === "pass2") qty.pass2 = 1;
-    if (preset === "day1") qty.dayFri = 1;
+    qty = { pass2: preset === "pass2" ? 1 : 0 };
     lastOrder = null;
     document.getElementById("buyerForm").reset();
     hideErr("err1"); hideErr("err2");
@@ -314,14 +286,10 @@
     document.getElementById("tkName").textContent = lastOrder.name;
     var ul = document.getElementById("tkItems");
     ul.innerHTML = "";
-    ["pass2", "dayFri", "daySat"].forEach(function (k) {
-      if (lastOrder.qty[k] > 0) {
-        var li = document.createElement("li");
-        li.textContent = lastOrder.qty[k] + "× " + t(k);
-        ul.appendChild(li);
-      }
-    });
-    var payload = "PROTIPRUDU2027|DEMO|" + lastOrder.no + "|P" + lastOrder.qty.pass2 + "F" + lastOrder.qty.dayFri + "S" + lastOrder.qty.daySat;
+    var li = document.createElement("li");
+    li.textContent = lastOrder.qty.pass2 + "× " + t("pass2");
+    ul.appendChild(li);
+    var payload = "PROTIPRUDU2027|DEMO|" + lastOrder.no + "|EB" + lastOrder.qty.pass2;
     var qr = qrcode(0, "M");
     qr.addData(payload);
     qr.make();
