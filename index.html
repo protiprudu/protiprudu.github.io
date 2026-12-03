@@ -18,21 +18,11 @@
 </head>
 <body>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="star" viewBox="0 0 200 200">
-      <path d="M100 4 L114 70 L170 22 L130 84 L196 92 L132 112 L178 170 L114 130 L104 196 L88 132 L30 178 L72 114 L6 106 L70 88 L24 30 L86 70 Z" fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="paw" viewBox="0 0 64 64">
-      <ellipse cx="32" cy="42" rx="14" ry="12"/><ellipse cx="14" cy="26" rx="6" ry="8"/><ellipse cx="26" cy="15" rx="6" ry="8"/><ellipse cx="40" cy="15" rx="6" ry="8"/><ellipse cx="51" cy="26" rx="6" ry="8"/>
-    </symbol>
-  </defs>
-</svg>
 
 <div class="demo-bar" data-i18n="demoBar">DEMO verzia stránky – nákup lístkov je len ukážka, nič sa neplatí.</div>
 
 <header class="nav" id="top">
-  <a class="nav__brand" href="#top" aria-label="Proti prúdu – domov"><img src="assets/img/logomark.svg" alt="" width="40" height="44"></a>
+  <a class="nav__brand" href="#top" aria-label="Proti prúdu – domov"><img src="assets/img/logo-secondary-pink.svg" alt="Proti prúdu – Punk Festival" width="150" height="44"></a>
   <nav class="nav__links" id="navLinks">
     <a href="#festival" data-i18n="navAbout">Festival</a>
     <a href="#program" data-i18n="navProgram">Program</a>
@@ -43,6 +33,7 @@
     <a href="#faq">FAQ</a>
   </nav>
   <div class="nav__right">
+    <a class="nav__ig" href="https://www.instagram.com/protiprudu_punkfestival/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></a>
     <div class="lang" role="group" aria-label="Jazyk / Language">
       <button type="button" data-lang="sk" aria-pressed="true">SK</button><button type="button" data-lang="en" aria-pressed="false">EN</button>
     </div>
@@ -56,10 +47,9 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero__photo" role="img" aria-label="Spevák s gitarou na koncerte"></div>
-  <svg class="star star--yellow hero__star" aria-hidden="true"><use href="#star"/></svg>
+  <img class="deco hero__star" src="assets/img/deco/hviezda_yellow.svg" alt="" aria-hidden="true">
   <div class="hero__inner">
-    <img class="hero__logo" src="assets/img/logo-primary-pink.svg" alt="Proti prúdu – Punk Festival" width="520" height="352">
-    <h1 class="shout" data-i18n="heroTitle">Otvárame prvý ročník!</h1>
+    <h1 class="shout hero__title" data-i18n="heroTitle">Otvárame prvý ročník!</h1>
     <p class="mono hero__lead" data-i18n="heroLead">Dva dni pod hviezdami, férový prístup a poctivý nekomerčný punk.</p>
     <div class="hero__meta">
       <div class="datebox"><strong>2027</strong><span data-i18n="heroDate">6–7 august</span></div>
@@ -88,6 +78,7 @@
 
 <!-- ABOUT -->
 <section class="section" id="festival">
+  <img class="deco deco--tr" src="assets/img/deco/hviezda3_yellow.svg" alt="" aria-hidden="true">
   <div class="wrap">
     <p class="kicker mono" data-i18n="aboutKicker">// o festivale</p>
     <h2 class="shout" data-i18n="aboutTitle">Plávame proti prúdu</h2>
@@ -116,6 +107,7 @@
 
 <!-- PROGRAM -->
 <section class="section section--torn section--ink" id="program">
+  <img class="deco deco--tr deco--x" src="assets/img/deco/x_yellow.svg" alt="" aria-hidden="true">
   <div class="wrap">
     <p class="kicker mono" data-i18n="progKicker">// program</p>
     <h2 class="shout" data-i18n="progTitle">Dve pódiá, jedna partia</h2>
@@ -153,7 +145,7 @@
 <section class="opencall" id="kapely">
   <div class="opencall__photo" role="img" aria-label="Spevák pri mikrofóne"></div>
   <div class="wrap opencall__inner">
-    <svg class="star star--pink opencall__star" aria-hidden="true"><use href="#star"/></svg>
+    <img class="opencall__star" src="assets/img/deco/hviezda_pink.svg" alt="" aria-hidden="true">
     <h2 class="shout" data-i18n="ocTitle">Máš kapelu a chceš hrať?</h2>
     <p class="mono big" data-i18n="ocLead">Dávame šancu neobjaveným talentom.</p>
     <p data-i18n="ocText">Prvý ročník patrí tým, ktorí si zaslúžia byť počutí. Na pódiu GARÁŽ hráš bez honorára, ale dostaneš:</p>
@@ -170,32 +162,29 @@
 
 <!-- TICKETS -->
 <section class="section section--pink" id="listky">
+  <img class="deco deco--tr deco--guitar" src="assets/img/deco/gitara_dark.svg" alt="" aria-hidden="true">
   <div class="wrap">
     <p class="kicker mono" data-i18n="tixKicker">// lístky</p>
-    <h2 class="shout shout--dark" data-i18n="tixTitle">Lístky už teraz v predaji</h2>
-    <p class="tix__note mono" data-i18n="tixNote">Čím skôr, tým lacnejšie. Kemp je v cene permanentky. Ceny sú vrátane DPH.</p>
+    <h2 class="shout shout--dark" data-i18n="tixTitle">Early bird je v predaji</h2>
+    <p class="tix__note mono" data-i18n="tixNote">Predpredaj bude mať viac vĺn a cena pôjde postupne hore – oplatí sa kúpiť čím skôr. Kemp je v cene permanentky. Ceny sú vrátane DPH.</p>
     <div class="tix">
       <article class="ticket-card ticket-card--main">
-        <span class="badge" id="phaseBadge">Early bird</span>
+        <span class="badge">Early bird</span>
         <h3 data-i18n="t2day">Permanentka 2 dni</h3>
         <p class="ticket-card__sub" data-i18n="t2daySub">piatok + sobota, kemp v cene</p>
-        <p class="price"><span id="price2">29</span> €</p>
+        <p class="price"><span class="js-p2">29</span> €</p>
         <ul class="tiers mono">
-          <li data-tier="early"><span data-i18n="tierEarly">Early bird (do 31. 3.)</span><b>29 €</b></li>
-          <li data-tier="pre"><span data-i18n="tierPre">Predpredaj</span><b>35 €</b></li>
-          <li data-tier="gate"><span data-i18n="tierGate">Na mieste</span><b>42 €</b></li>
+          <li class="is-now"><span>Early bird</span><b><span class="js-p2">29</span> €</b></li>
+          <li><span data-i18n="tierNext">Ďalšie vlny predpredaja</span><b data-i18n="soon">čoskoro</b></li>
         </ul>
         <button class="btn btn--dark btn--block" type="button" data-buy="pass2" data-i18n="buy">Kúpiť</button>
       </article>
-      <article class="ticket-card">
+      <article class="ticket-card ticket-card--soon">
         <h3 data-i18n="t1day">Jednodňová</h3>
         <p class="ticket-card__sub" data-i18n="t1daySub">piatok alebo sobota</p>
-        <p class="price"><span id="price1">22</span> €</p>
-        <ul class="tiers mono">
-          <li data-tier="pre"><span data-i18n="tierPre">Predpredaj</span><b>22 €</b></li>
-          <li data-tier="gate"><span data-i18n="tierGate">Na mieste</span><b>26 €</b></li>
-        </ul>
-        <button class="btn btn--dark btn--block" type="button" data-buy="day1" data-i18n="buy">Kúpiť</button>
+        <p class="price price--soon" data-i18n="soonCap">Čoskoro</p>
+        <p class="mono" data-i18n="t1dayText">Jednodňové lístky a cenu ďalších vĺn ohlásime neskôr. Sleduj náš Instagram.</p>
+        <button class="btn btn--dark btn--block" type="button" disabled data-i18n="soonSale">Čoskoro v predaji</button>
       </article>
       <article class="ticket-card ticket-card--vol">
         <h3 data-i18n="tVol">Dobrovoľník</h3>
@@ -210,6 +199,7 @@
 
 <!-- VOLUNTEERS -->
 <section class="section" id="dobrovolnici">
+  <img class="deco deco--tr" src="assets/img/deco/hviezda2_pink.svg" alt="" aria-hidden="true">
   <div class="wrap vol">
     <div>
       <p class="kicker mono" data-i18n="volKicker">// dobrovoľníci</p>
@@ -241,7 +231,7 @@
       <button class="btn btn--pink btn--block" type="submit" data-i18n="volSend">Odoslať prihlášku</button>
       <p class="demo-note" data-i18n="demoForm">DEMO – prihláška sa nikam neodošle.</p>
       <div class="form__ok" id="volOk" hidden>
-        <svg class="star star--yellow" aria-hidden="true"><use href="#star"/></svg>
+        <img class="form__ok-star" src="assets/img/deco/hviezda2_yellow.svg" alt="" aria-hidden="true">
         <p class="shout shout--sm" data-i18n="volOkT">Si v tom s nami!</p>
         <p data-i18n="volOk">V ostrej verzii by ti teraz prišiel e-mail s rozpisom zmien. Toto je len ukážka – nič sa neodoslalo.</p>
       </div>
@@ -252,7 +242,7 @@
 <!-- SHELTER -->
 <section class="section section--purple" id="utulok">
   <div class="wrap shelter">
-    <svg class="shelter__paw" aria-hidden="true"><use href="#paw"/></svg>
+    <img class="shelter__heart" src="assets/img/deco/srdce_yellow.svg" alt="" aria-hidden="true">
     <div>
       <p class="kicker mono" data-i18n="shKicker">// punkáč s dobrým srdcom</p>
       <h2 class="shout" data-i18n="shTitle">Výťažok ide útulku</h2>
@@ -293,6 +283,7 @@
 
 <!-- FAQ -->
 <section class="section section--ink" id="faq">
+  <img class="deco deco--tr deco--smile" src="assets/img/deco/smajlik_pink.svg" alt="" aria-hidden="true">
   <div class="wrap wrap--narrow">
     <p class="kicker mono">// FAQ</p>
     <h2 class="shout" data-i18n="faqTitle">Časté otázky</h2>
@@ -319,11 +310,18 @@
         <a href="mailto:protiprudu.info@gmail.com">protiprudu.info@gmail.com</a>
       </div>
       <div>
+        <p class="mono" data-i18n="ftFollow">Sleduj nás</p>
+        <a class="footer__ig" href="https://www.instagram.com/protiprudu_punkfestival/" target="_blank" rel="noopener"><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg> @protiprudu_punkfestival</a>
+      </div>
+      <div>
         <p class="mono" data-i18n="ftWhen">Kedy a kde</p>
         <p data-i18n="ftWhenTxt">6.–7. 8. 2027 · Camping Slnečné skaly, Rajecké Teplice</p>
       </div>
     </div>
-    <p class="footer__slogan shout shout--sm">Change the rules · No risk, no story</p>
+    <div class="footer__slogans">
+      <img src="assets/img/deco/change_the_rules_pink.svg" alt="Change the rules" width="250" height="106">
+      <img src="assets/img/deco/no_risk_no_story_yellow.svg" alt="No risk, no story" width="220" height="110">
+    </div>
     <p class="footer__demo mono small" data-i18n="ftDemo">Toto je ukážková (demo) verzia stránky. Nákup lístkov a formuláre nie sú skutočné – nič sa neplatí ani neodosiela.</p>
     <p class="mono small">© 2027 Proti prúdu</p>
   </div>
@@ -341,16 +339,8 @@
       <h2 class="shout shout--sm" id="coTitle" data-i18n="co1T">Vyber si lístky</h2>
       <div class="pick">
         <div class="pick__row">
-          <div><b data-i18n="t2day">Permanentka 2 dni</b><small class="mono"><span data-i18n="t2daySub">piatok + sobota, kemp v cene</span> · <span class="js-p2">29</span> €</small></div>
+          <div><b data-i18n="t2day">Permanentka 2 dni</b><small class="mono">Early bird · <span data-i18n="t2daySub">piatok + sobota, kemp v cene</span> · <span class="js-p2">29</span> €</small></div>
           <div class="qty" data-qty="pass2"><button type="button" data-d="-1" aria-label="−">−</button><output>0</output><button type="button" data-d="1" aria-label="+">+</button></div>
-        </div>
-        <div class="pick__row">
-          <div><b data-i18n="t1dayFri">Jednodňová – piatok</b><small class="mono"><span class="js-p1">22</span> €</small></div>
-          <div class="qty" data-qty="dayFri"><button type="button" data-d="-1" aria-label="−">−</button><output>0</output><button type="button" data-d="1" aria-label="+">+</button></div>
-        </div>
-        <div class="pick__row">
-          <div><b data-i18n="t1daySat">Jednodňová – sobota</b><small class="mono"><span class="js-p1">22</span> €</small></div>
-          <div class="qty" data-qty="daySat"><button type="button" data-d="-1" aria-label="−">−</button><output>0</output><button type="button" data-d="1" aria-label="+">+</button></div>
         </div>
       </div>
       <p class="total"><span data-i18n="total">Spolu</span> <b><span class="js-total">0</span> €</b></p>
@@ -389,7 +379,7 @@
       <h2 class="shout shout--sm" data-i18n="co4T">Hotovo, vidíme sa pri rieke!</h2>
       <div class="eticket" id="eticket">
         <div class="eticket__top">
-          <img src="assets/img/logo-primary-pink.svg" alt="Proti prúdu" width="160" height="108">
+          <img src="assets/img/logo-secondary-pink.svg" alt="Proti prúdu" width="160" height="47">
           <div class="mono">
             <small data-i18n="order">Objednávka</small>
             <b id="orderNo">PP27-000000</b>
