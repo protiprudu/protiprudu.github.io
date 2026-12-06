@@ -297,7 +297,8 @@ body.modal-open{overflow:hidden}
   .hero__title{font-size:clamp(3rem,15vw,4.6rem)}
   .nav__brand img{width:118px}
   .nav{gap:.6rem;padding:.55rem 14px}
-  .nav__right{gap:.55rem}
+  .nav__right{gap:.45rem}
+  .ig{width:23px;height:23px}
   .deco--tr{top:22px;right:14px;width:56px}
   .deco--guitar{width:88px;top:14px}
   .deco--x{width:44px}
