@@ -15,8 +15,8 @@
     aboutKicker: "// about", aboutTitle: "Swimming against the current",
     aboutP1: "Proti prúdu (“Against the Current”) is a two-day open-air punk festival with camping, in nature by the river, just outside Žilina.",
     aboutP2: "We don’t want to compete with big festivals on star names. We want a smaller, fair, community festival where you’re not a customer but part of the crew. Only the Slovak and Czech scene plays here – known names and bands nobody has discovered yet.",
-    fact1a: "2 days", fact1b: "Friday – Saturday, camping from Friday 12:00 to Sunday 12:00",
-    fact2a: "2 stages", fact2b: "main stage + GARÁŽ for up-and-coming bands",
+    fact1a: "2 days", fact1b: "Friday – Saturday, camping from Friday 12:00 to Sunday 12:00 (€4 on site)",
+    fact2a: "2 stages", fact2b: "main stage with 15 bands + GARÁŽ for up-and-coming bands",
     fact3a: "~2,000 people", fact3b: "small on purpose, no crushing crowds",
     fact4a: "100 % SK/CZ", fact4b: "punk rock, hardcore, ska-punk, street punk",
     val1: "Built by people from the community, not an agency.",
@@ -26,24 +26,24 @@
     val5t: "For the shelter", val5: "The festival’s profit goes to an animal shelter.",
     val6t: "Respect", val6: "We\u2019re all in this together. Treat others fairly \u2013 and if anything\u2019s up, our team at the info stand will help.",
     progKicker: "// line-up", progTitle: "Two stages, one crew",
-    stage1tag: "5–6 bands a day", stage1t: "Main stage",
-    stage1: "Slovak and Czech punk bands. In year one, smaller and mid-sized names – exactly the ones you want to see up close.",
+    stage1tag: "15 bands", stage1t: "Main stage",
+    stage1: "Slovak and Czech punk bands, headlined by Davová psychóza and The Fialky. Friday starts later, Saturday is packed.",
     stage2tag: "open call · ~5 bands a day",
     stage2: "A stage for new and local bands picked through an open call. Late-night punk/ska DJ set.",
     stage3tag: "all day", stage3t: "DIY zone",
-    stage3: "Screen-print shirts and patches on the spot, a vinyl and fanzine swap, and the shelter’s stand.",
-    lineupTitle: "Line-up coming soon",
-    lineupSub: "It’ll be worth it. We only announce bands we’ve actually signed.",
+    stage3: "Screen-print punk patches on scraps of recycled fabric on the spot, a vinyl and fanzine swap, and the shelter’s stand.",
+    lineupTitle: "Main stage line-up",
+    lineupSub: "The exact timetable will be published in June 2027.",
     ocTitle: "Got a band and want to play?",
     ocLead: "We give undiscovered talent a chance.",
-    ocText: "Year one belongs to those who deserve to be heard. On the GARÁŽ stage you play without a fee, but you get:",
+    ocText: "The open call for the GARÁŽ stage runs throughout the whole campaign. You play without a fee, but you get:",
     oc1: "a slot at a festival in front of hundreds of people", oc2: "food and drinks", oc3: "entry and a spot in the camp", oc4: "promotion on the festival’s social media",
     ocSend: "Send us your music (a link, a few words about the band, where you’re from):",
     tixKicker: "// tickets", tixTitle: "Early bird on sale now",
-    tixNote: "Presale will come in several waves and the price will go up step by step – the sooner you buy, the better. Camping is included in the 2-day pass. Prices include VAT.",
-    t2day: "2-day pass", t2daySub: "Friday + Saturday, camping included",
-    tierNext: "Next presale waves", soon: "coming soon", soonCap: "Soon", soonSale: "On sale soon",
-    t1dayText: "We’ll announce day tickets and the price of the next waves later. Follow our Instagram.",
+    tixNote: "The sooner, the cheaper. Right now only the early bird pass is on sale; prices of the next waves will be announced when they start. Prices include VAT.",
+    t2day: "2-day pass", t2daySub: "Friday + Saturday",
+    tierNext: "1st and 2nd presale wave", soon: "coming soon", soonCap: "Soon", soonSale: "From 1 Apr 2027",
+    t1dayText: "Day tickets will be added from the 1st presale wave (1 Apr 2027).",
     buy: "Buy",
     t1day: "Day ticket", t1daySub: "Friday or Saturday",
     tVol: "Volunteer", tVolSub: "for working shifts", free: "€0",
@@ -58,42 +58,83 @@
     demoForm: "DEMO – the application is not sent anywhere.",
     volOkT: "You’re in!", volOk: "In the real version you’d now get an e-mail with the shift schedule. This is only a preview – nothing was sent.",
     shKicker: "// a punk with a good heart", shTitle: "Profit goes to the shelter",
-    shLead: "The festival’s profit (income minus costs) goes to a shelter for abandoned animals. Charity isn’t an add-on – it’s part of who we are.",
-    sh1: "the shelter’s own stand at the festival – adoptions and info", sh2: "pet food collection – bring a pack and you help", sh3: "after the festival we’ll publish where every euro went",
+    shLead: "The festival’s profit (income minus costs) goes to the Žilina animal shelter (Žilinský útulok). Charity isn’t an add-on – it’s part of who we are.",
+    sh1: "the shelter’s own stand at the festival – adoptions and info", sh2: "pet food collection – bring a pack and you help", sh3: "after the festival we’ll publish the accounts and where every euro went",
     shSoon: "We’ll announce the specific shelter soon.",
     plKicker: "// location & travel", plTitle: "By the river, under the rocks", plMap: "Open a larger map ↗",
-    plCarT: "By car", plCar: "about 10 km from Žilina towards Rajec (road 64). Parking at the entrance.",
-    plBusT: "By public transport", plBus: "bus from Žilina towards Rajecké Teplice / Rajec; the Poluvsie stop is a few minutes’ walk from the camp.",
-    plCampT: "Camping", plCamp: "open from Friday 12:00 to Sunday 12:00, showers and toilets, two tent zones in the quieter parts of the site.",
-    plSiteT: "On site", plSite: "two stages, food trucks incl. vegan food, a bar that takes cards, info stand and first aid.",
+    plCarT: "By car", plCar: "from Žilina towards Rajec (road 64). Parking right opposite the campsite.",
+    plCampT: "Camping", plCamp: "open from Friday 12:00 to Sunday 12:00. Not included in the ticket – if you camp, you pay the campsite €4 on site for the whole festival. Showers and toilets, two tent zones in the quieter parts of the site.",
+    plSiteT: "On site", plSite: "two stages, 8 food trucks incl. vegan food, a bar with reusable cups, cashless payments, free drinking water, shade, info stand, paramedics, security and an awareness team.",
     faqTitle: "FAQ",
-    q1: "Is camping included in the ticket?", a1: "Yes. Camping is included in the 2-day pass. The camp is open from Friday 12:00 to Sunday 12:00.",
-    q2: "When will you announce the bands?", a2: "We’ll announce the first bands in spring 2027. We only announce bands we’ve signed – no empty promises.",
-    q3: "Can I pay by card?", a3: "Yes, the bar is cashless. Drinks come in reusable cups.",
+    q1: "Is camping included in the ticket?", a1: "No. Not everyone stays overnight, so only those who camp pay: €4 for the whole festival, directly to the campsite on site. The camp is open from Friday 12:00 to Sunday 12:00.",
+    q2: "When will you publish the timetable?", a2: "The main stage line-up is complete from the start of ticket sales. GARÁŽ bands are added step by step from the open call and the exact timetable will be published in June 2027. We only announce bands we’ve actually signed.",
+    q3: "Can I pay by card?", a3: "Yes, both the bar and the food trucks are cashless. Drinks come in reusable cups.",
     q4: "How does the volunteer ticket work?", a4: "Sign up, pick an area and work the agreed shifts. In return you get festival entry and food during your shift.",
-    q5: "Where does the profit go?", a5: "To an animal shelter. After the festival we’ll publish how much money went where.",
-    q6: "What if I don’t feel safe?", a6: "There’s a visible awareness team at the festival. Zero tolerance for racism, sexism and homophobia – find us at the info stand.",
-    q7: "What if there’s a storm?", a7: "We have a weather emergency plan, certified structures and evacuation routes. During the festival we’ll post live updates on social media.",
-    ftContact: "Contact", ftFollow: "Follow us", ftWhen: "When & where", ftWhenTxt: "6–7 Aug 2027 · Camping Slnečné skaly, Rajecké Teplice",
+    q5: "Where does the profit go?", a5: "To the Žilina animal shelter. After the festival we’ll publish the accounts and the amount the shelter received.",
+    q6: "What if I don’t feel safe?", a6: "There’s a visible awareness team, security and paramedics at the festival. Zero tolerance for racism, sexism and homophobia – find us at the info stand.",
+    q7: "What if there’s a storm or a heatwave?", a7: "We follow SHMÚ weather warnings, structures are certified and anchored, and we have an evacuation plan. In the heat there’s free drinking water, shade and paramedics, and part of the programme can move to the evening. We post live updates on social media.",
+    ftContact: "Contact", ftFollow: "Follow us", ftWhen: "When & where", ftWhenTxt: "6–7 Aug 2027 · Autocamp Slnečné skaly, Rajecké Teplice",
     ftDemo: "This is a demo version of the site. Ticket purchase and forms are not real – nothing is charged or sent.",
     co1T: "Pick your tickets",
     total: "Total", next: "Continue", back: "Back", toPay: "To payment",
     co2T: "Your details", emailHint: "This is where your tickets would go.", terms: "I agree to the festival terms",
-    co3T: "Payment", demoPay: "DEMO – nothing will be charged. The card details are made up and are not sent anywhere.",
+    co3T: "Payment", demoPay: "DEMO – nothing will be charged. In the real version payment goes through TooToot. The card details are made up and are not sent anywhere.",
     cardNo: "Card number", cardExp: "Expiry", pay: "Pay",
     co4T: "Done – see you by the river!", order: "Order", tkDemo: "SAMPLE TICKET – NOT VALID FOR ENTRY",
+    luFri: "Friday 6 Aug",
+    luSat: "Saturday 7 Aug",
+    luMore: "+ one more band soon",
+    luNote: "Bands for the GARÁŽ stage are added step by step during the campaign from the open call.",
+    ocFormT: "Band application",
+    ocBand: "Band name",
+    ocCity: "Where you’re from",
+    ocLink: "Link to your music (Bandcamp, YouTube, Spotify…)",
+    ocAbout: "A few words about the band",
+    ocSendBtn: "Send application",
+    ocOkT: "Got it!",
+    ocOk: "In the real version we’d get back to you by e-mail. This is only a preview – nothing was sent.",
+    ocMail: "Prefer e-mail?",
+    campT: "Camping is not included in the ticket.",
+    campTxt: "If you camp, you pay the campsite €4 on site for the whole festival.",
+    tierEarly: "Early bird until 31 Mar",
+    tierGate: "At the gate",
+    tierGateTxt: "remaining tickets",
+    merchT: "Limited merch",
+    merchTxt: "Only 300 printed T-shirts for €25. When they’re gone, they’re gone. You can print your own patch in the DIY zone – for free.",
+    tixTT: "Tickets are sold online via TooToot; the remaining ones will be available on site.",
+    plDist: "about 10 km from Žilina",
+    plTrainT: "By train or bus",
+    plTrain: "Both trains and buses run from Žilina to Rajecké Teplice. We recommend them – no driving after the festival.",
+    cocKicker: "// code of conduct",
+    cocTitle: "A few crew rules",
+    coc1t: "Respect.",
+    coc1: "Zero tolerance for racism, sexism and homophobia.",
+    coc2t: "No means no.",
+    coc2: "Respect other people’s boundaries – in the pit and outside it.",
+    coc3t: "You’re not alone.",
+    coc3: "If you don’t feel safe or see a problem, go to the awareness team or the info stand.",
+    coc4t: "Look after yourself.",
+    coc4: "Drink water (it’s free), get out of the sun and follow security and paramedics.",
+    coc5t: "Clean up after yourself.",
+    coc5: "Reusable cups, sorted waste – we leave the riverside the way we found it.",
+    q8: "Can I come for just one day?",
+    a8: "Yes. Day tickets will be added from the 1st presale wave (1 Apr 2027).",
+    q9: "Can my band play on the GARÁŽ stage?",
+    a9: "Yes. The open call runs throughout the whole campaign – fill in the application in the bands section.",
+    ftCoc: "Code of conduct",
+    coCamp: "Camping (€4) is paid on site, it’s not included.",
     tkMail: "In the real version the ticket would also arrive by e-mail.", print: "Print", close: "Close"
   };
   var MSG = {
     sk: {
       errQty: "Vyber aspoň jeden lístok.", errName: "Napíš meno.", errEmail: "Skontroluj e-mail.", errTerms: "Potvrď súhlas s podmienkami.",
-      errAdult: "Dobrovoľníci musia mať aspoň 18 rokov.", paying: "Spracúvam…",
-      pass2: "Permanentka 2 dni + kemp (early bird)"
+      errAdult: "Dobrovoľníci musia mať aspoň 18 rokov.", errBand: "Napíš názov kapely.", errLink: "Pridaj odkaz na vašu hudbu.", paying: "Spracúvam…",
+      pass2: "Permanentka 2 dni (early bird)"
     },
     en: {
       errQty: "Pick at least one ticket.", errName: "Enter your name.", errEmail: "Check your e-mail.", errTerms: "Please accept the terms.",
-      errAdult: "Volunteers must be at least 18.", paying: "Processing…",
-      pass2: "2-day pass + camping (early bird)"
+      errAdult: "Volunteers must be at least 18.", errBand: "Enter the band name.", errLink: "Add a link to your music.", paying: "Processing…",
+      pass2: "2-day pass (early bird)"
     }
   };
 
@@ -308,6 +349,19 @@
     hideErr("volErr");
     vf.reset();
     document.getElementById("volOk").hidden = false;
+  });
+
+  /* ---------- open call form (demo) ---------- */
+  var of = document.getElementById("ocForm");
+  of.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var band = of.elements.band.value.trim(), link = of.elements.link.value.trim(), email = of.elements.email.value.trim();
+    if (!band) return showErr("ocErr", t("errBand"));
+    if (!/^https?:\/\/\S+\.\S+/.test(link)) return showErr("ocErr", t("errLink"));
+    if (!EMAIL_RE.test(email)) return showErr("ocErr", t("errEmail"));
+    hideErr("ocErr");
+    of.reset();
+    document.getElementById("ocOk").hidden = false;
   });
 
   applyLang(lang);
