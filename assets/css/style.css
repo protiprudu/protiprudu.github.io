@@ -111,6 +111,12 @@ p{margin:0 0 1em}
 .section--pink{background:var(--pink);color:var(--ink)}
 .section--pink .kicker{color:var(--ink)}
 .section--purple{background:var(--purple)}
+.section--yellow{background:var(--yellow);color:var(--ink)}
+.section--yellow .kicker{color:var(--ink)}
+.coc{list-style:none;counter-reset:c;padding:0;margin:1rem 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.coc li{counter-increment:c;background:var(--white);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:1rem 1.1rem 1rem 3.6rem;position:relative}
+.coc li::before{content:counter(c);position:absolute;left:1rem;top:.7rem;font:400 2rem/1 var(--head);color:var(--pink);-webkit-text-stroke:1px var(--ink)}
+.coc b{display:block;font:400 1.35rem/1.1 var(--head);text-transform:uppercase;margin-bottom:.2em}
 .section--torn{clip-path:polygon(0 2%,8% 0,22% 1.5%,37% 0,52% 2%,68% .5%,83% 2%,100% 0,100% 98%,90% 100%,74% 98.5%,58% 100%,41% 98%,25% 99.6%,10% 98%,0 100%)}
 .card{background:var(--ink2);border:3px solid var(--white);box-shadow:8px 8px 0 var(--pink);padding:1.6rem}
 
@@ -139,9 +145,14 @@ p{margin:0 0 1em}
 .lineup{margin-top:3.5rem;border:3px dashed var(--pink);padding:1.8rem}
 .lineup__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem 1.5rem}
 .lineup__head p{margin:0}
-.lineup__grid{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
-.lineup__grid li{font:400 2rem/1 var(--head);text-align:center;padding:1.1rem .5rem;background:repeating-linear-gradient(-45deg,#262727 0 10px,#1b1c1c 10px 20px);border:2px solid rgba(255,255,255,.25);color:rgba(255,255,255,.35);letter-spacing:.2em}
-.lineup__grid li:nth-child(3n+1){color:rgba(255,77,166,.55)}
+.lu{display:grid;grid-template-columns:1fr 1fr;gap:2rem 3rem;margin-top:1.6rem}
+.lu h4{margin:0 0 .6rem;font-weight:700;color:var(--yellow);font-size:1rem;letter-spacing:.06em;text-transform:uppercase;border-bottom:2px dashed rgba(255,255,255,.35);padding-bottom:.4rem}
+.lu__head{font:400 clamp(2.4rem,5vw,4rem)/.95 var(--head);text-transform:uppercase;color:var(--pink);text-shadow:3px 3px 0 var(--ink),5px 5px 0 var(--yellow);margin:0 0 .6rem}
+.lu ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.3rem 1.2rem}
+.lu li{font:400 clamp(1.4rem,2.4vw,1.9rem)/1.15 var(--head);text-transform:uppercase}
+.lu li:nth-child(even){color:var(--yellow)}
+.lu li.lu__more{font:700 .95rem/1.9 var(--mono);text-transform:none;color:rgba(255,255,255,.6)}
+.lu__note{margin:1.6rem 0 0;opacity:.85}
 
 /* open call */
 .opencall{position:relative;overflow:hidden;padding:110px 0}
@@ -150,6 +161,8 @@ p{margin:0 0 1em}
 .opencall__inner{position:relative;max-width:1180px}
 .opencall__inner>*:not(svg){max-width:620px}
 .opencall__star{position:absolute;left:-30px;top:-110px;width:96px;height:auto;transform:rotate(-8deg)}
+.oc-form{position:relative;max-width:620px;margin:1.6rem 0 1rem;background:rgba(20,21,21,.94)}
+.oc-mail a{color:var(--yellow)}
 .ticks{list-style:none;padding:0;margin:0 0 1.4rem}
 .ticks li{padding-left:1.8em;position:relative;margin:.35em 0}
 .ticks li::before{content:"✶";position:absolute;left:0;color:var(--pink);font-size:1.2em;line-height:1.2}
@@ -157,6 +170,14 @@ p{margin:0 0 1em}
 
 /* tickets */
 .tix__note{font-size:1.05rem;margin-top:-.4rem}
+.tix__camp{background:var(--ink);color:var(--white);display:inline-block;padding:.55em .9em;margin:.2rem 0 0;transform:rotate(-.5deg);box-shadow:4px 4px 0 var(--yellow)}
+.tix__camp b{color:var(--yellow)}
+.merch{display:flex;align-items:center;gap:1.2rem;margin-top:2.6rem;border:3px dashed var(--ink);padding:1.1rem 1.3rem;max-width:720px}
+.merch__ico{width:70px;flex:none;transform:rotate(-10deg)}
+.merch h3{font:400 1.7rem/1 var(--head);text-transform:uppercase;margin-bottom:.3em}
+.merch p{margin:0}
+.tix__tt{margin:1.4rem 0 0}
+.co-camp{opacity:.8;margin:-.4rem 0 1rem}
 .tix{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:1.6rem;margin-top:2rem;align-items:start}
 .ticket-card{position:relative;background:var(--white);color:var(--ink);border:3px solid var(--ink);padding:1.6rem;box-shadow:8px 8px 0 var(--ink)}
 .ticket-card::before,.ticket-card::after{content:"";position:absolute;top:50%;width:22px;height:22px;border-radius:50%;background:var(--pink);border:3px solid var(--ink)}
@@ -181,6 +202,8 @@ p{margin:0 0 1em}
 .vol{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
 .form label{display:block;margin-bottom:1rem}
 .form label>span{display:block;font:700 .9rem var(--mono);text-transform:uppercase;margin-bottom:.3em}
+.form textarea{width:100%;font:1rem var(--body);padding:.75em .8em;border:3px solid var(--white);background:var(--ink);color:var(--white);border-radius:0;resize:vertical}
+.form textarea:focus{border-color:var(--yellow);outline:none}
 .form input:not([type=checkbox]){width:100%;font:1rem var(--body);padding:.75em .8em;border:3px solid var(--white);background:var(--ink);color:var(--white);border-radius:0}
 .form input:focus{border-color:var(--yellow);outline:none}
 .form small{display:block;margin-top:.3em;opacity:.75}
@@ -198,7 +221,9 @@ label.check input{width:20px;height:20px;accent-color:var(--pink);margin:.15em 0
 
 /* shelter */
 .shelter{display:grid;grid-template-columns:240px 1fr;gap:3rem;align-items:center}
-.shelter__heart{width:200px;height:auto;transform:rotate(-8deg)}
+.shelter__art{position:relative;width:220px}
+.shelter__paw{display:block;width:220px;height:220px;fill:var(--pink);transform:rotate(-14deg);filter:drop-shadow(8px 8px 0 var(--yellow))}
+.shelter__heart{position:absolute;right:-26px;top:-30px;width:80px;height:auto;transform:rotate(12deg)}
 
 /* place */
 .place{display:grid;grid-template-columns:1.2fr 1fr;gap:2.5rem;align-items:start}
@@ -284,7 +309,10 @@ body.modal-open{overflow:hidden}
   .tix{gap:2rem}
   .lineup__grid{grid-template-columns:repeat(2,1fr)}
   .shelter{grid-template-columns:1fr;gap:1rem}
-  .shelter__heart{width:110px}
+  .shelter__art{width:120px}
+  .shelter__paw{width:120px;height:120px}
+  .shelter__heart{width:48px;right:-18px;top:-18px}
+  .lu{grid-template-columns:1fr}
 }
 @media (max-width:560px){
   body{font-size:16px}
