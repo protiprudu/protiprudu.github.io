@@ -69,7 +69,7 @@
     q1: "Is camping included in the ticket?", a1: "No. Not everyone stays overnight, so only those who camp pay: €4 for the whole festival, directly to the campsite on site. The camp is open from Friday 12:00 to Sunday 12:00.",
     q2: "When will you publish the timetable?", a2: "The main stage line-up is complete from the start of ticket sales. GARÁŽ bands are added step by step from the open call and the exact timetable will be published in June 2027. We only announce bands we’ve actually signed.",
     q3: "Can I pay by card?", a3: "Yes, both the bar and the food trucks are cashless. Drinks come in reusable cups.",
-    q4: "How does the volunteer ticket work?", a4: "Sign up, pick an area and work the agreed shifts. In return you get festival entry and food during your shift.",
+    q4: "How does the volunteer ticket work?", a4: "Sign up, pick an area and work the agreed shifts. In return you get festival entry and food during your shift. Applications are open until 1 July 2027.",
     q5: "Where does the profit go?", a5: "To the Žilina animal shelter. After the festival we’ll publish the accounts and the amount the shelter received.",
     q6: "What if I don’t feel safe?", a6: "There’s a visible awareness team, security and paramedics at the festival. Racism, sexism and homophobia have no place here – find us at the info stand.",
     q7: "What if there’s a storm or a heatwave?", a7: "We follow SHMÚ weather warnings, structures are certified and anchored, and we have an evacuation plan. In the heat there’s free drinking water, shade and paramedics, and part of the programme can move to the evening. We post live updates on social media.",
@@ -121,6 +121,7 @@
     a9: "Yes. The open call runs throughout the whole campaign – fill in the application in the bands section.",
     ftCoc: "Code of conduct",
     coCamp: "Camping (€4) is paid on site, it’s not included.",
+    volDeadline: "Applications open until", volDeadlineDate: "1 July 2027",
     tkMail: "In the real version the ticket would also arrive by e-mail.", print: "Print", close: "Close"
   };
   var MSG = {
