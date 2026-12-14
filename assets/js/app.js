@@ -122,6 +122,7 @@
     ftCoc: "Code of conduct",
     coCamp: "Camping (€4) is paid on site, it’s not included.",
     volDeadline: "Applications open until", volDeadlineDate: "1 July 2027",
+    shLink: "More about the shelter ↗",
     tkMail: "In the real version the ticket would also arrive by e-mail.", print: "Print", close: "Close"
   };
   var MSG = {
